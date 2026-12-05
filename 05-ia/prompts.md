@@ -3,9 +3,10 @@
 Registrá **todos** los prompts que usaste durante el examen, en cualquier herramienta (Perplexity, NotebookLM, Claude, Gamma).
 
 ## Prompt 1
-- **Herramienta:**Perplexity
+- **Herramienta:** Perplexity
 - **Etapa:** 1
-- **Prompt:**ROL: experto en segurdad e hig
+- **Prompt:**
+- ROL: experto en segurdad e hig
 CONTEXTO:  Yerbatera Tres Fronteras S.R.L. es una pyme de la provincia de Misiones que produce yerba mate orgánica en paquetes de 500 g. La empresa quiere lanzar una línea premium para exportarla a Asunción, Paraguay, cruzando por la zona de Posadas–Encarnación.
 La gerencia pidió un dossier de lanzamiento compuesto por un informe, una presentación y una planilla de respaldo, para decidir si avanza con el proyecto.
 REQUERIMIENTO:  ¿Qué riesgos hay en el proceso y cómo se previenen?

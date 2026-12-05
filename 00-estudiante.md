@@ -1,8 +1,8 @@
 # Datos del estudiante
 
 - **Apellido y nombre:**
-- GALVAN, HUGO
-- **Tecnicatura:** (Higiene y Seguridad / Comercio Exterior / Marketing Digital / Seguros / Administración de Empresas)
+- Florencia Agustina Martinez
+- **Tecnicatura:** Higiene y Seguridad 
 - **Cohorte / turno:**
 - **Fecha:**
-- **Consigna que desarrollo:** `consignas/` + nombre del archivo
+- **Consigna que desarrollo:** `consignas/Higiene y Seguridad`Módulo: matriz de riesgos laborales de la planta Pregunta  + examen-informaticaMARTINEZ.
